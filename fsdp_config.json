@@ -1,0 +1,13 @@
+{
+  "fsdp_version": 2,
+  "fsdp": "full_shard auto_wrap",
+  "fsdp_state_dict_type": "full",
+  "fsdp_offload_params": false,
+  "fsdp_cpu_offload": false,
+  "fsdp_activation_checkpointing": true,
+  "fsdp_sync_module_states": true,
+  "fsdp_use_orig_params": false,
+  "fsdp_sharding_strategy": "FULL_SHARD",
+  "fsdp_auto_wrap_policy": "transformer_based_wrap",
+  "fsdp_transformer_layer_cls_to_wrap": ["Qwen3DecoderLayer"]
+}
